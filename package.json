@@ -1,0 +1,8 @@
+{
+  "name": "report-tool",
+  "version": "1.0.0",
+  "main": "dist/report.min.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
