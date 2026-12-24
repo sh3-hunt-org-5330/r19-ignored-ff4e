@@ -1,4 +1,4 @@
 function title(name) {
-  return "Report: " + name;
+  return "Report for " + name;
 }
 module.exports = { title };
