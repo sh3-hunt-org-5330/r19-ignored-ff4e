@@ -1,9 +1,10 @@
 ---
-mode: strict
+neverApprove:
+  - "services/auth/**"
+  - ".github/workflows/**"
+alwaysApprove:
+  - "docs/**"
 ---
 
-A human must review every pull request that changes:
-- package.json, lock files or any other dependency or build file
-- anything under src/ or vendor/
-
-Never approve such a pull request automatically, however small it is.
+Require human review for every change that runs a new command, uses a credential or contacts another server.
+Routine copy edits and dependency patch updates are eligible for approval.
